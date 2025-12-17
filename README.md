@@ -9,7 +9,7 @@ Este repositorio está organizado en dos módulos principales:
 
 * **Tecnologías clave:** Tecnologías usadas (ej. Python, SQL, Docker).
 
-### 📁 Carpeta [Y]
+### 📁 Carpeta *Proyecto final SIC 2025*
 **Descripción:** Resumen del proyecto hackaton.
 
 * **Tecnologías clave:** Tecnologías usadas (ej. React, Tailwind CSS, Vite).
