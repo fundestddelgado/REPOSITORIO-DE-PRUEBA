@@ -4,7 +4,7 @@ Este repositorio está organizado en dos módulos principales:
 
 ---
 
-### 📁 Carpeta [X]
+### 📁 Carpeta *Hackaton SIC 2025*
 **Descripción:** Resumen de su proyecto final en el SIC.
 
 * **Tecnologías clave:** Tecnologías usadas (ej. Python, SQL, Docker).
